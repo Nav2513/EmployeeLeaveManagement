@@ -28,12 +28,13 @@ public class Register extends HttpServlet {
         String gender = req.getParameter("gender1");
         String email = req.getParameter("email1");
         String password = req.getParameter("password1");
+        String role = req.getParameter("role1");
 
 
         try {
 
             Connection connection = DbConnection.getConnection();
-            String registerQuery = "INSERT INTO employee VALUES (?, ?, ?, ?, ?, ?)";
+            String registerQuery = "INSERT INTO employee VALUES (?, ?, ?, ?, ?, ?, ?)";
             PreparedStatement preparedStatement = connection.prepareStatement(registerQuery);
 
             preparedStatement.setString(1, name);
@@ -42,6 +43,7 @@ public class Register extends HttpServlet {
             preparedStatement.setString(4, gender);
             preparedStatement.setString(5, email);
             preparedStatement.setString(6, password);
+            preparedStatement.setString(7, role);
 
             int count = preparedStatement.executeUpdate();
 

@@ -40,8 +40,9 @@ public class Login extends HttpServlet {
                     User user = new User();
 
                     user.setName(resultSet.getString("name"));
-                    user.setEmail(resultSet.getString("username"));
-                    user.setUsername(resultSet.getString("email"));
+                    user.setEmail(resultSet.getString("email"));
+                    user.setUsername(resultSet.getString("username"));
+                    user.setRole(resultSet.getString("role"));
 
                     HttpSession session = req.getSession();
                     session.setAttribute("session_user", user);

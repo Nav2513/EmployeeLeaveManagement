@@ -19,7 +19,12 @@
     <h3> Name : <%= user.getName() %></h3>
     <h3> Username : <%= user.getUsername() %></h3>
     <h3> Email : <%= user.getEmail() %></h3>
-
+    <h3> Role : <%= user.getRole() %></h3>
+    <br/>
+    <br/>
+    <a href="applyLeave.jsp">Apply leave</a>
+    <br/>
+    <br/>
     <a href="logout" >Logout</a>
 </body>
 </html>
