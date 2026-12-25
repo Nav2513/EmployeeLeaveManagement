@@ -2,6 +2,7 @@ package in.leaveManagement.controllers;
 
 
 import in.leaveManagement.dbConnections.DbConnection;
+import jakarta.servlet.RequestDispatcher;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
@@ -45,9 +46,14 @@ public class Register extends HttpServlet {
             int count = preparedStatement.executeUpdate();
 
             if(count > 0){
-                System.out.println("Success");
+                resp.getWriter().println("<h3 style='color:green'> Registration SuccessFul </h3>");
+                RequestDispatcher requestDispatcher = req.getRequestDispatcher("profile.html");
+                requestDispatcher.include(req, resp);
+
             } else {
-                System.out.println("Failure");
+                resp.getWriter().println("<h3 style='color:red'> Registration SuccessFul </h3>");
+                RequestDispatcher requestDispatcher = req.getRequestDispatcher("login.html");
+                requestDispatcher.include(req, resp);
             }
 
 

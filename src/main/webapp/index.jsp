@@ -13,5 +13,6 @@
 <body>
     <h2>Welcome page</h2>
     <a href="register.html">Register here</a>
+    <a href="login.html">login here</a>
 </body>
 </html>
