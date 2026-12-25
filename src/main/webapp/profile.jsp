@@ -1,4 +1,4 @@
-<%--
+<%@ page import="in.leaveManagement.beans.User" %><%--
   Created by IntelliJ IDEA.
   User: Nav
   Date: 12/25/2026
@@ -11,6 +11,15 @@
     <title>profile</title>
 </head>
 <body>
-    <h2>Profile page</h2>
+    <%
+        User user = (User) session.getAttribute("session_user");
+    %>
+
+    <h2>Profile page</h2> <br/> <br/>
+    <h3> Name : <%= user.getName() %></h3>
+    <h3> Username : <%= user.getUsername() %></h3>
+    <h3> Email : <%= user.getEmail() %></h3>
+
+    <a href="logout" >Logout</a>
 </body>
 </html>

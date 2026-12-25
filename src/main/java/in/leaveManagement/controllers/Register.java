@@ -47,12 +47,12 @@ public class Register extends HttpServlet {
 
             if(count > 0){
                 resp.getWriter().println("<h3 style='color:green'> Registration SuccessFul </h3>");
-                RequestDispatcher requestDispatcher = req.getRequestDispatcher("profile.html");
+                RequestDispatcher requestDispatcher = req.getRequestDispatcher("login.html");
                 requestDispatcher.include(req, resp);
 
             } else {
                 resp.getWriter().println("<h3 style='color:red'> Registration SuccessFul </h3>");
-                RequestDispatcher requestDispatcher = req.getRequestDispatcher("login.html");
+                RequestDispatcher requestDispatcher = req.getRequestDispatcher("register.html");
                 requestDispatcher.include(req, resp);
             }
 
